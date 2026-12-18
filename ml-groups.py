@@ -9,7 +9,7 @@ for round_number in range(1, 5):
 
         first = abs(value - centres[0])
 
-        second = abs(value - centres[1])
+        second = abs(value - centres[1])p
 
         groups[0 if first <= second else 1].append(value)
 
